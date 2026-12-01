@@ -2,3 +2,5 @@
 node_modules/
 .DS_Store
 Thumbs.db
+_check.ps1
+_*.ps1
